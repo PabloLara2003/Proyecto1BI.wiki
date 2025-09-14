@@ -19,9 +19,7 @@ Este documento permite asegurar que la solución analítica esté alineada con l
 
 Aquí se incluye el archivo PDF con el Canvas completado:  
 
-➡️ **[CanvasML](https://github.com/user-attachments/files/22316351/CanvasML.v1.2.1.G2.1.pdf)**  
-
-*(Sube el archivo al repositorio y actualiza el link con la ruta correcta en GitHub)*  
+➡️ **[CanvasML](https://github.com/user-attachments/files/22316351/CanvasML.v1.2.1.G2.1.pdf)**
 
 ---
 
