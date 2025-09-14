@@ -62,3 +62,11 @@ La distribución fue equitativa: **33.3 puntos para cada integrante**. Esto refl
 3. Repartir de manera más diferenciada las responsabilidades analíticas, de modo que cada integrante profundice en un modelo distinto y se tenga una mayor especialización.  
 4. Reforzar la validación cruzada con diferentes métricas adicionales (ej. AUC, matriz de confusión normalizada).  
 
+---
+
+## Accesos rápidos a archivos del repositorio  
+
+- [CanvasML v1.2.1 G2.pdf](../blob/main/CanvasML%20v1.2.1%20G2.pdf)  
+- [Datos_prueba_etiquetado.xlsx](../blob/main/Datos_prueba_etiquetado.xlsx)  
+- [PresentaciónProy1Etapa1G2.mp4](../blob/main/PresentaciónProy1Etapa1G2.mp4)  
+- [Proyecto1Etapa1.ipynb](../blob/main/Proyecto1Etapa1.ipynb)  
